@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forum</title>
+  <!-- CSS Forum -->
+  <link rel="stylesheet" href="Forum.css">
+  <!-- JS Forum -->
+  <script src="Forum.js" defer></script>
+</head>
+<body>
+  <div class="container create-post-container" id="container">
+    <header>
+      <!-- Barre de recherche -->
+      <input type="text" id="search-bar" placeholder="Rechercher des postes...">
+      <!-- Bouton pour afficher le formulaire de création de post -->
+      <button class="add-post-btn" id="add-post-btn">+ Nouveau post</button>
+    </header>
+
+    <!-- Formulaire de création de post -->
+    <div class="create-post-wrapper">
+      <form class="create-post" action="../../../Traffic-law-tunisia/controller/Create_Post.php" method="POST" enctype="multipart/form-data">
+        <textarea name="post-title" class="post-content post-content-title" placeholder="Écrire le titre de votre poste..." maxlength="112"></textarea>
+        <textarea name="post-description" class="post-content post-content-description" placeholder="Écrire votre poste..." maxlength="2000"></textarea>
+        <input type="file" name="post-image" accept="image/*" class="post-content-image">
+        <p>Veuillez remplir tous les champs du post et ajouter une image si nécessaire !</p>
+        <button type="submit" class="add-post-btn" id="create-post-btn">Poster</button>
+      </form>
+    </div>
+
+    <!-- Tags des posts -->
+    <div class="tags">
+      <button class="tag">#Signalisation</button>
+      <button class="tag">#Croisement</button>
+      <button class="tag">#Circulation</button>
+      <button class="tag">#Vitesse</button>
+      <button class="tag">#Feux</button>
+      <button class="tag">#Tableau de bord</button>
+    </div>
+
+    <!-- Liste des posts -->
+    <div class="posts">
+      <!-- Affichage des posts -->
+    </div>
+  </div>
+</body>
+</html>

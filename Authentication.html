@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+	<link rel="stylesheet" href="Authentication.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="Authentication.js"defer></script>
+</head>
+<body>
+    <h2></h2>
+   
+
+    <!-- sign up  -->
+   
+    <div class="container" id="container">
+        <div class="form-container sign-up-container">
+            <form id="form1" action="../../controller/signup.php" method="POST">
+                <h1>créer un compte</h1><br>
+             
+                <!-- sign up with personnal info -->
+                <span style="font-size: medium ;"><b>utilisez votre e-mail pour vous inscrire</b></span>
+                <input type="text" id="username" name="username" placeholder="username" />
+                <div id="usernameError" class="error"></div>
+                <input type="email" id="email" name="email" placeholder="Email" />
+                <div id="emailError" class="error"></div>
+                <div class="password-container">
+                    <input type="password" id="pwd" name="pwd" class="password-field" placeholder="Mot de passe" />
+                    <i class="far fa-eye toggle-password" style="cursor: pointer;"></i><br>
+                </div>    
+                <div id="pwdError" class="error"></div>
+                <button>s'inscrire</button>
+            </form>
+        </div>
+         <!-- sign in -->
+        <div class="form-container sign-in-container">
+            <form id="form2" action="../../controller/login.php" method="post">
+                <h1>Se connecter</h1><br>
+              
+                <!-- sign in with personal info -->
+                <span style="font-size: medium ;"><b>utilisez votre compte</b></span>
+                <input type="email" id="email1" name="email" placeholder="Email" />
+                <div id="emailError1" class="error"></div>
+                <div class="password-container">
+      
+                    <input  type="password" name="pwd" id="pwd1" class="password-field"  placeholder="Password" />
+                    <i class="far fa-eye toggle-password" style="cursor: pointer;"></i>
+                </div>
+                <div id="pwdError1" class="error"></div>
+                <a href="forgot-password.html"><u>Mot de passe oublié?</u></a>
+                <button>Se connecter</button>
+                <div id="loginError" class="error"></div>
+            </form>
+        </div>
+        <div class="overlay-container">
+            <div class="overlay">
+                <div class="overlay-panel overlay-left">
+                    <h1>Bienvenue!</h1>
+                    <p>Entrez vos informations personnelles et commencez votre parcours du code de la route avec nous</p>
+                    <button class="ghost" id="SeConnecter">Se connecter</button>
+                </div>
+                 <div class="overlay-panel overlay-right">
+                    <h1>Bon retour !</h1>
+                    <p>Prêt à réussir votre code de la route ?</p>
+                    <button class="ghost" id="Sinscrire">S'inscrire</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+		<p>
+
+			
+		</p>
+	</footer>
+<style> .error {
+            font-size: 12px;
+            margin-top: 5px;
+        } 
+</style>
+	
+</body>
+</html>

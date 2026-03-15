@@ -1,0 +1,234 @@
+/* Style général */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #000000;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+/* Conteneur principal */
+.container {
+  width: 100%;
+  max-width: 800px;
+}
+
+/* En-tête */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+#search-bar {
+  padding: 10px;
+  width: 50%;
+  border-radius: 5px;
+  border: none;
+  background-color: #dddddd;
+  color: #000000;
+}
+
+/* Bouton Ajouter un post */
+.add-post-btn {
+  padding: 10px 15px;
+  background-color: #43b581;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.add-post-btn:hover {
+  background-color: #3ca374;
+}
+
+/* Formulaire de création de post */
+.create-post-wrapper {
+  display: none; /* Par défaut, le formulaire est masqué */
+  flex-direction: column;
+  text-align: center;
+  padding: 10px;
+  background: #dddddd;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.create-post-wrapper.active {
+  display: block; /* Affichage du formulaire lorsqu'il est actif */
+}
+
+.create-post textarea {
+  background-color: #eeeeee;
+  color: #000000;
+  padding: 15px;
+  border-radius: 8px;
+  border: none;
+  width: 100%;
+  margin-bottom: 10px;
+  resize: none;
+}
+
+.post-content-title {
+  font-size: x-large;
+  font-weight: bold;
+}
+
+.post-content-description {
+  font-size: medium;
+  height: 150px;
+  max-height: 250px;
+}
+
+/* Message de contrôle du contenu du formulaire */
+.create-post-wrapper .create-post p {
+  display: none;
+  text-align: start;
+  color: red;
+  font-weight:bold;
+  margin: 3px;
+}
+
+.create-post-wrapper .create-post p.show-error {
+  display: block;
+}
+
+#create-post-btn {
+  margin-top: 5px;
+  padding: 10px 15px;
+  background-color: #43b581;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#create-post-btn:hover {
+  background-color: #3ca374;
+}
+
+/* Champ de téléchargement de fichier */
+.file-input {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.file-input label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #000000;
+}
+
+.file-input input[type="file"] {
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  background-color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.file-input input[type="file"]:hover {
+  background-color: #f0f0f0;
+}
+
+
+/* Tags */
+.tags {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tag {
+  padding: 8px 12px;
+  background-color: #7289da;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.tag:hover {
+  background-color: #5b6eae;
+}
+
+/* Liste des posts */
+.posts {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Enlever style de lien */
+
+.posts a{
+  text-decoration:none;
+}
+
+/* Style d'un post */
+.post {
+  background-color: #eeeeee;
+  padding: 15px;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.post:hover {
+  transform: translateY(-2px);
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.post-title {
+  color: #f9b917;
+  font-size: 1.2em;
+}
+
+.post-description {
+  color: #000000;
+  margin-bottom: 10px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  -webkit-line-clamp: 3;
+  max-height: 4.5em;
+  line-height: 1.5em;
+  text-overflow: ellipsis;
+}
+
+.post-info {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 15px;
+}
+
+.comments-count {
+  color: #7289da;
+  font-size: 0.9em;
+}
+
+.post-date {
+  color: #959595;
+  font-size: 0.85em;
+}

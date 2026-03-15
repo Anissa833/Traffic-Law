@@ -1,0 +1,108 @@
+/* Style général */
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: transparent;
+    color: #cf2e2e;
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+/* Container principal des quiz */
+.quiz-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: transparent;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(229, 43, 43, 0.1);
+    border: none;
+}
+
+/* Chaque quiz (question + réponses) */
+.quiz-item {
+    margin-bottom: 30px;
+    padding: 20px;
+    border-bottom: 1px solid #cf2e2e;
+}
+
+/* Section de la question */
+.question-section {
+    margin-bottom: 20px;
+}
+
+.question-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #066536;
+    margin-bottom: 10px;
+}
+
+.question-category,
+.question-difficulty {
+    font-size: 1rem;
+    color: #e57373;
+}
+
+/* Affichage des réponses sous forme de boutons */
+.answers-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.answer button {
+    padding: 12px;
+    font-size: 1.1rem;
+    color: #cf2e2e;
+    background-color: #cf2e2e;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    text-align: center;
+}
+
+.answer button:hover {
+    background-color: #cf2e2e;
+}
+
+.answer button:focus {
+    outline: none;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #cf2e2e;
+    color: #cf2e2e;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.site-footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Section Hero */
+.hero-section {
+    background: linear-gradient(45deg, #cf2e2e, #cf2e2e);
+    color: #cf2e2e;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.hero-section h6 {
+    font-size: 1.25rem;
+    color: #f1c40f;
+}
